@@ -1,0 +1,4 @@
+com\microservicios\productos\service\ProductoService.class
+com\microservicios\productos\controller\ProductoController.class
+com\microservicios\productos\model\Producto.class
+com\microservicios\productos\ProductosServiceApplication.class

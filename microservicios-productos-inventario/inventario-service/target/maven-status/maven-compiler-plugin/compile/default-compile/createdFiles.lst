@@ -1,0 +1,6 @@
+com\microservicios\inventario\InventarioServiceApplication.class
+com\microservicios\inventario\client\ProductoClient.class
+com\microservicios\inventario\model\StockResponse.class
+com\microservicios\inventario\service\InventarioService.class
+com\microservicios\inventario\model\ItemInventario.class
+com\microservicios\inventario\controller\InventarioController.class
